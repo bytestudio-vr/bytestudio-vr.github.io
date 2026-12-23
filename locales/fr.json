@@ -140,7 +140,7 @@
   "faq.unicode.question": "Que faire si les accents deviennent des échappements Unicode dans le presse-papiers ?",
   "faq.unicode.answer": "Le texte est préservé à l’identique par défaut, y compris les échappements littéraux dans le code et le JSON. Certaines versions du serveur GNOME échappent les caractères accentués. Pour un hôte concerné, ouvre Compatibility et active Decode clipboard Unicode escapes ; ce choix est mémorisé pour l’adresse et le port. Il concerne uniquement le texte reçu du serveur et peut modifier des échappements littéraux : laisse-le désactivé sur les hôtes non concernés. Il ne corrige pas le sens casque vers serveur, qui nécessite une correction côté serveur. Le partage du presse-papiers concerne uniquement le texte.",
   "faq.data.question": "Où vont mes données ?",
-  "faq.data.answer": "La connexion va directement du casque à ton PC. Il n’y a ni compte ni relais cloud. Le certificat du serveur est épinglé à la première utilisation, et les identifiants de connexion restent sur le casque, chiffrés.",
+  "faq.data.answer": "La connexion va directement du casque à ton PC. Il n’y a ni compte ni relais cloud. Le certificat du serveur est épinglé à la première utilisation, et les identifiants de connexion restent sur le casque, chiffrés. Démarrer l’essai Ultra envoie un seul événement anonyme (nom de l’événement et version de l’application) pour compter les essais ; voir la politique de confidentialité.",
   "faq.flat.question": "Puis-je revenir aux panneaux plats après avoir acheté Ultra ?",
   "faq.flat.answer": "Oui. Ultra permet de choisir des panneaux courbés ou plats. Aucune forme n’est imposée définitivement.",
   "final.title": "Ton bureau est déjà dans la pièce.",
