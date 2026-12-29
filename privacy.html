@@ -153,13 +153,13 @@
 
   <article class="policy-en" lang="en" data-language-content="en">
   <h1>Privacy Policy</h1>
-  <p class="updated">Last updated: December 23, 2026</p>
+  <p class="updated">Last updated: December 29, 2026</p>
 
   <p>
     This policy applies to the <strong>ByteStudio Remote Desktop</strong> application for Meta Quest
     (package <code>com.bytestudio.linuxdesktop</code>), published by <strong>ByteStudio VR</strong>
-    ("we", "us"). It explains what information the app handles and why. The anonymous trial event
-    sent by the app is described in section 5; analytics on this product website are described
+    ("we", "us"). It explains what information the app handles and why. The anonymous trial events
+    sent by the app are described in section 5; analytics on this product website are described
     separately in section 12 and are not part of the app.
   </p>
 
@@ -167,9 +167,9 @@
     <strong>In short, for the app:</strong> the app processes connection information, remote desktop
     content and input to connect your headset to the computer that <em>you</em> choose. Saved
     connection information stays in the app's private storage on your headset. We operate no app
-    backend. When you start the Ultra trial, the app sends one anonymous event (trial started and
-    app version) to count trials; see section 5. We do not sell personal data or use it for
-    advertising or profiling.
+    backend. When the Ultra offer is shown or the trial is started, the app sends anonymous events
+    (offer shown with its source, trial started with the app version) to count them; see
+    section 5. We do not sell personal data or use it for advertising or profiling.
     <strong>The Ultra platform feature request covers the collection and processing of your numeric
     Meta user ID (USER_ID) and this app's purchase records (IAP)</strong> through the Horizon Platform
     SDK solely to verify ownership, unlock Ultra, restore access and refresh the local unlock state.
@@ -212,15 +212,15 @@
       <tr>
         <td>Ultra trial start date</td>
         <td>Remember that the 7-day trial was used and show the days remaining</td>
-        <td>Stored locally in a separate preferences file; not sent with the trial event.</td>
+        <td>Stored locally in a separate preferences file; not sent with the trial events.</td>
       </tr>
     </tbody>
   </table>
   <p>
     These saved records stay on the headset and are not uploaded to the publisher or to Umami, and
-    the app's data is excluded from Android backups. The only network message the app sends besides
-    its connection to your computer and to Meta's platform services is the anonymous trial event
-    described in section 5, which carries none of these records. The credentials needed to log in
+    the app's data is excluded from Android backups. The only network messages the app sends besides
+    its connection to your computer and to Meta's platform services are the anonymous trial events
+    described in section 5, which carry none of these records. The credentials needed to log in
     are sent to your chosen computer during a connection, as described in section 3.
   </p>
 
@@ -276,14 +276,16 @@
     of your use. The app does not use cookies. We do not build profiles and we do not sell data.
   </p>
   <p>
-    The app sends a single anonymous event to Umami Cloud when you start the Ultra trial:
-    <code>trial_started</code> with the app version. It is sent only by release builds, only when
-    you press "Try", and carries no Meta user ID, no account, no device or advertising identifier,
-    no connection information and no trial date. We use it only to count how many trials are
-    started, per version and per day; nothing is sent if you do not start the trial. As with any
-    request to Umami, the service receives technical information such as an IP address and
-    request headers to process it. Umami Cloud hosts this data in the European Union (Frankfurt)
-    and retains it for six months under the current plan. See sections 7 and 12 for more on Umami.
+    The app sends two anonymous events to Umami Cloud for the Ultra offer:
+    <code>paywall_shown</code> with the place where the offer was opened (add_screen, curved_row,
+    curved_switch or layout), and <code>trial_started</code> with the app version. They are sent
+    only by release builds and carry no Meta user ID, no account, no device or advertising
+    identifier, no connection information and no trial date. We use them only to count how often
+    the offer is shown and how many trials are started, per source, version and day; nothing is
+    sent if you do not trigger them. As with any request to Umami, the service receives technical
+    information such as an IP address and request headers to process it. Umami Cloud hosts this
+    data in the European Union (Frankfurt) and retains it for six months under the current plan.
+    See sections 7 and 12 for more on Umami.
   </p>
 
   <h2 id="platform-data">6. Meta platform, in-app purchase and your Meta user ID</h2>
@@ -315,8 +317,8 @@
     can also be removed by clearing the app's data in headset settings or uninstalling it.
   </div>
   <p>
-    The trial counter described in section 5 is separate from these Meta features: it carries no
-    Meta user ID and is not linked to your account or purchase records.
+    The trial counters described in section 5 are separate from these Meta features: they carry no
+    Meta user ID and are not linked to your account or purchase records.
   </p>
   <table class="questions-table">
     <thead>
@@ -385,7 +387,7 @@
     The app exchanges RDP data with your chosen computer as described in section 3. For Ultra, the
     account and purchase requests covered by this policy are exchanged with Meta as described in section 6.
     We do not sell or rent these data, and do not provide them to advertisers. The only analytics
-    recipient for the app is Umami Cloud, which receives the anonymous trial event described in
+    recipient for the app is Umami Cloud, which receives the anonymous trial events described in
     section 5; no connection information, credential, desktop content or Meta user ID is sent to it.
     Website analytics are described in section 12.
   </p>
@@ -417,7 +419,7 @@
   </p>
   <p>
     We do not maintain a publisher-side database of app users, Meta IDs or purchases, nor any
-    record of who started a trial: the event in section 5 has no identifier linking it to you, so
+    record of who started a trial: the events in section 5 have no identifier linking them to you, so
     we cannot select or delete an individual event. We cannot
     remotely erase the private storage of your headset. We will check for any information we hold,
     delete it where applicable, and guide you through removing local app data. If there is no
@@ -483,8 +485,8 @@
     When enabled, other pages of this website use <a href="https://umami.is/" rel="noopener">Umami Cloud</a> to
     measure page views, visits, referral sources, browser and device types, approximate location,
     and clicks on links to the Meta Horizon Store. A click does not tell us whether you
-    installed the app or bought Ultra. The app's own anonymous trial event uses the same Umami Cloud
-    service and is described in section 5.
+    installed the app or bought Ultra. The app's own anonymous trial events use the same Umami Cloud
+    service and are described in section 5.
   </p>
   <p>
     Umami hosts the analytics data. It does not use tracking cookies or track visitors across
@@ -504,13 +506,13 @@
 
   <article class="policy-fr" lang="fr" data-language-content="fr" hidden>
   <h1>Politique de confidentialité</h1>
-  <p class="updated">Dernière mise à jour : 23 décembre 2026</p>
+  <p class="updated">Dernière mise à jour : 29 décembre 2026</p>
 
   <p>
     Cette politique s’applique à l’application <strong>ByteStudio Remote Desktop</strong> pour Meta Quest
     (paquet <code>com.bytestudio.linuxdesktop</code>), publiée sous le nom <strong>ByteStudio VR</strong>
-    (« nous »). Elle explique quelles informations l’application traite et dans quel but. L’événement
-    anonyme envoyé par l’application au démarrage de l’essai est décrit à la section 5 ; la mesure
+    (« nous »). Elle explique quelles informations l’application traite et dans quel but. Les événements
+    anonymes envoyés par l’application pour l’essai sont décrits à la section 5 ; la mesure
     d’audience de ce site de présentation est décrite séparément à la section 12 et ne fait pas partie
     de l’application.
   </p>
@@ -519,10 +521,11 @@
     <strong>En résumé, pour l’application :</strong> l’application traite les informations de connexion,
     le contenu du bureau distant et les commandes afin de relier ton casque à l’ordinateur que
     <em>tu</em> choisis. Les informations de connexion enregistrées restent dans le stockage privé de
-    l’application sur ton casque. Nous n’exploitons aucun serveur pour l’application. Au démarrage de
-    l’essai Ultra, l’application envoie un événement anonyme (démarrage de l’essai et version de
-    l’application) pour compter les essais ; voir la section 5. Nous ne vendons pas de données
-    personnelles ni ne les utilisons à des fins publicitaires ou de profilage.
+    l’application sur ton casque. Nous n’exploitons aucun serveur pour l’application. Quand l’offre
+    Ultra est affichée ou l’essai démarré, l’application envoie des événements anonymes (offre
+    affichée avec sa source, essai démarré avec la version de l’application) pour les compter ;
+    voir la section 5. Nous ne vendons pas de données personnelles ni ne les utilisons à des fins
+    publicitaires ou de profilage.
     <strong>La demande d’accès aux fonctionnalités de la plateforme pour Ultra couvre la collecte et
     le traitement de ton identifiant utilisateur numérique Meta (USER_ID) et des enregistrements
     d’achat de cette application (IAP)</strong> via le Horizon Platform SDK, uniquement pour vérifier
@@ -568,16 +571,16 @@
       <tr>
         <td>Date de début de l’essai Ultra</td>
         <td>Mémoriser que l’essai de 7 jours a été utilisé et afficher les jours restants</td>
-        <td>Enregistrée localement dans un fichier de préférences séparé ; absente de l’événement d’essai.</td>
+        <td>Enregistrée localement dans un fichier de préférences séparé ; absente des événements d’essai.</td>
       </tr>
     </tbody>
   </table>
   <p>
     Ces enregistrements restent sur le casque et ne sont envoyés ni à l’éditeur ni à Umami, et les
-    données de l’application sont exclues des sauvegardes Android. Le seul message réseau que
+    données de l’application sont exclues des sauvegardes Android. Les seuls messages réseau que
     l’application envoie en dehors de sa connexion à ton ordinateur et aux services de la
-    plateforme Meta est l’événement d’essai anonyme décrit à la section 5, qui ne contient aucun de
-    ces enregistrements. Les identifiants nécessaires à l’ouverture de session sont transmis à
+    plateforme Meta sont les événements d’essai anonymes décrits à la section 5, qui ne contiennent
+    aucun de ces enregistrements. Les identifiants nécessaires à l’ouverture de session sont transmis à
     l’ordinateur choisi pendant une connexion, comme décrit à la section 3.
   </p>
 
@@ -639,16 +642,17 @@
     cookies. Nous ne créons pas de profils et ne vendons pas de données.
   </p>
   <p>
-    L’application envoie un seul événement anonyme à Umami Cloud au démarrage de l’essai Ultra :
-    <code>trial_started</code> avec la version de l’application. Il n’est envoyé que par les builds
-    de release, uniquement lorsque tu appuies sur « Try », et ne contient ni identifiant
-    utilisateur Meta, ni compte, ni identifiant d’appareil ou publicitaire, ni information de
-    connexion, ni date d’essai. Nous l’utilisons uniquement pour compter les essais démarrés, par
-    version et par jour ; rien n’est envoyé si tu ne démarres pas l’essai. Comme pour toute requête
-    à Umami, le service reçoit des informations techniques telles que l’adresse IP et les en-têtes
-    de la requête pour la traiter. Umami Cloud héberge ces données dans l’Union européenne
-    (Francfort) et les conserve six mois avec l’offre actuelle. Voir les sections 7 et 12 pour
-    Umami.
+    L’application envoie deux événements anonymes à Umami Cloud pour l’offre Ultra :
+    <code>paywall_shown</code> avec l’endroit où l’offre a été ouverte (add_screen, curved_row,
+    curved_switch ou layout), et <code>trial_started</code> avec la version de l’application. Ils
+    ne sont envoyés que par les builds de release et ne contiennent ni identifiant utilisateur
+    Meta, ni compte, ni identifiant d’appareil ou publicitaire, ni information de connexion, ni
+    date d’essai. Nous les utilisons uniquement pour compter les affichages de l’offre et les
+    essais démarrés, par source, version et jour ; rien n’est envoyé si tu ne les déclenches pas.
+    Comme pour toute requête à Umami, le service reçoit des informations techniques telles que
+    l’adresse IP et les en-têtes de la requête pour la traiter. Umami Cloud héberge ces données
+    dans l’Union européenne (Francfort) et les conserve six mois avec l’offre actuelle. Voir les
+    sections 7 et 12 pour Umami.
   </p>
 
   <h2 id="platform-data-fr">6. Plateforme Meta, achat intégré et identifiant utilisateur Meta</h2>
@@ -683,8 +687,8 @@
     casque ou en désinstallant l’application.
   </div>
   <p>
-    Le compteur d’essais décrit à la section 5 est distinct de ces fonctionnalités Meta : il ne
-    contient aucun identifiant utilisateur Meta et n’est relié ni à ton compte ni à tes
+    Les compteurs d’essais décrits à la section 5 sont distincts de ces fonctionnalités Meta : ils
+    ne contiennent aucun identifiant utilisateur Meta et ne sont reliés ni à ton compte ni à tes
     enregistrements d’achat.
   </p>
   <table class="questions-table">
@@ -762,7 +766,7 @@
     Pour Ultra, les demandes de compte et d’achat couvertes par cette politique sont échangées avec
     Meta comme décrit à la section 6. Nous ne vendons ni ne louons ces données et ne les fournissons
     pas à des annonceurs. Le seul destinataire de mesure d’audience pour l’application est Umami
-    Cloud, qui reçoit l’événement d’essai anonyme décrit à la section 5 ; aucune information de
+    Cloud, qui reçoit les événements d’essai anonymes décrits à la section 5 ; aucune information de
     connexion, aucun identifiant, aucun contenu de bureau et aucun identifiant utilisateur Meta ne
     lui est envoyé. La mesure d’audience du site est décrite à la section 12.
   </p>
@@ -799,7 +803,7 @@
   <p>
     Nous ne tenons aucune base de données côté éditeur concernant les utilisateurs de l’application,
     les identifiants Meta ou les achats, et aucun enregistrement de qui a démarré un essai :
-    l’événement de la section 5 ne contient aucun identifiant permettant de le relier à toi, nous ne
+    les événements de la section 5 ne contiennent aucun identifiant permettant de les relier à toi, nous ne
     pouvons donc pas sélectionner ni supprimer un événement individuel. Nous ne pouvons pas effacer
     à distance le stockage privé de ton casque. Nous vérifions les informations que nous détenons,
     les supprimons lorsque cela s’applique et t’accompagnons pour supprimer les données locales. Si
@@ -872,8 +876,8 @@
     <a href="https://umami.is/" rel="noopener">Umami Cloud</a> pour mesurer les pages vues, les visites,
     les sources de provenance, les types de navigateur et d’appareil, la localisation approximative
     et les clics sur les liens menant à la fiche Meta Horizon Store. Un clic ne nous indique pas si tu
-    as installé l’application ou acheté Ultra. L’événement d’essai anonyme de l’application utilise
-    le même service Umami Cloud et est décrit à la section 5.
+    as installé l’application ou acheté Ultra. Les événements d’essai anonymes de l’application
+    utilisent le même service Umami Cloud et sont décrits à la section 5.
   </p>
   <p>
     Umami héberge les données de mesure d’audience. Il n’utilise pas de cookies de suivi et ne suit
